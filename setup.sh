@@ -26,10 +26,11 @@ else
 fi
 
 # Enable SMB and download the config
-sudo touch /etc/samba/smb.conf
-sudo curl 'https://git.samba.org/samba.git/?p=samba.git;a=blob_plain;f=examples/smb.conf.default;hb=HEAD' -o /etc/samba/smb.conf
-sudo systemctl start smb.service
-sudo systemctl enable smb.service
+## COMMENTING OUT, NOT SURE IF THIS IS NECESSARY. TEST
+#sudo touch /etc/samba/smb.conf
+#sudo curl 'https://git.samba.org/samba.git/?p=samba.git;a=blob_plain;f=examples/smb.conf.default;hb=HEAD' -o /etc/samba/smb.conf
+#sudo systemctl start smb.service
+#sudo systemctl enable smb.service
 
 # Configure firewall
 sudo ufw default deny
