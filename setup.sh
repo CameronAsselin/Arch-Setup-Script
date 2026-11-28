@@ -14,6 +14,7 @@ sudo systemctl enable cups.service
 sudo systemctl enable syncthing@cameron.service
 sudo systemctl enable libvirtd.service
 sudo systemctl enable ollama.service
+sudo systemctl enable bluetooth.service
 
 # Ask user if the device is a laptop and install/enable/start tlp if it is
 read -p "Is this a laptop? (y/n) (default = y): " answer
